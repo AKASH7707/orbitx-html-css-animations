@@ -1,0 +1,331 @@
+*{
+    margin: 0;
+    padding: 0;
+    color:  #0B0F1A;
+    font-family: "TASA Orbiter", sans-serif;
+}
+
+body{
+    background-image: linear-gradient(to right, white, #0055ff44)
+}
+
+section{
+    margin-left: 100px;
+    margin-right: 50px;
+}
+
+/* Header */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 50px;
+}
+
+#navLogoContainer{
+    display: flex;
+    align-items: center;
+}
+
+#navLogoContainer h3{
+    font-family: "Rubik Gemstones", system-ui;
+    font-weight: 800;
+    font-size: 40px;
+    color: #23272e;
+}
+
+header img{
+    width: 70px;
+    background-color: #0055ff90;
+    border-radius: 100%;
+    margin-right: 10px;
+    padding: 2px;
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a:hover{
+    /* background-color: #0055ff92; */
+    background-image: linear-gradient(to bottom, #0055ff84, #00bfff88);
+    padding: 10px;
+    border-radius: 25px;
+}
+
+/* Home */
+
+#home{
+    display: flex;
+    align-items: center;
+}
+
+#homeContents h3{
+    margin-bottom: 30px;
+}
+
+#homeContents a{
+    text-decoration: none;
+    color: white;
+    background-image: linear-gradient(to right, black, #0055ff84);
+    padding: 10px 10px;
+    font-size: 25px;
+    border-radius: 20px;
+}
+
+#homeContents a:hover{
+    background-image: linear-gradient(to right, #0055ff, #0055ff84);
+}
+
+#homeImages{
+    width: 65%;
+    display: flex;
+    justify-content: center;
+    height: 75vh;
+    position: relative;
+    top: 100px;
+}
+#homeImages img{
+    width: 50%;
+    position: absolute;
+    transition: top 5s, left 9s;
+}
+
+#ship1{
+    top: 0;
+}
+
+#ship2{
+    left: 0;
+}
+
+#ship3{
+    top: 0;
+    height: 400px;
+    right: 0;
+    bottom: 160px;
+}
+
+#homeImages:hover #ship1 {
+    top: -70px;
+}
+
+#homeImages:hover #ship2 {
+    left: -100px
+}
+
+#homeImages:hover #ship3 {
+    top: 70px
+}
+
+/* About */
+
+#about{
+    margin-top: -50px;
+}
+
+.heading{
+    text-align: center;
+    font-family: "Audiowide", sans-serif;
+    color: #0055ff;
+}
+
+#aboutContainer{
+    display: flex;
+    gap: 100px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+#aboutContainer img{
+    width: 600px;
+}
+
+#aboutContent p{
+    text-align: justify;
+    font-size: 20px;
+}
+
+#aboutContent li{
+    list-style: none;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+#aboutContent span{
+    margin-left: 20px;
+}
+
+/* Service */
+
+#services{
+    margin-top: 100px;
+}
+
+#services img{
+    margin-top: 10px;
+    width: 390px;
+}
+
+#services img:hover{
+    border: #6a00ff 5px solid;
+}
+
+
+#serviceMain{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    margin-top: 30px;
+    align-items: center;
+}
+
+#serviceMain p{
+    font-size: 20px;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+/* Testimonials */
+
+#testimonials{
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+
+.testimonials-main{
+    display:grid;
+    grid-template-columns: 1fr 5fr;
+    gap: 30px;
+    align-self: center;
+    margin-top: 70px;
+}
+
+.testimonal-img img{
+    width: 150px;
+    border-radius: 50%;
+}
+
+.testimonial-container {
+    margin-top: 10px;
+}
+
+.testimonial-container p{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: justify;
+}
+.testimonial-container h2{
+    margin-bottom: 10px;
+}
+
+
+/* Contact */
+
+.contact-container{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    /* margin-left: -100px; */
+    gap: 20px;  
+}
+
+.icon-container i{
+    font-size: 30px;
+}
+
+.icon-container {
+    padding: 10px;
+    border-radius: 100%;
+}
+
+.icon-container:hover{
+    background-image: linear-gradient(to right, #0055ff, #00bfff);
+    animation: animRotate 2s;
+}
+
+#contact a{
+    color: black;
+}
+
+#contact a:hover{
+    color: white;
+}
+
+@keyframes animRotate {
+    0% {
+        transform: rotate(30deg);
+        background-image: linear-gradient(to bottom, #0055ff, #050b2e);
+    }
+
+    20% {
+        transform: rotate(-30deg);
+        background-image: linear-gradient(to right, #0055ff, #00bfff);
+    }
+
+    40% {
+        transform: rotate(30deg);
+        background-image: linear-gradient(to top, #6a00ff, #0055ff);
+    }
+
+    60% {
+        transform: rotate(-30deg);
+        background-image: linear-gradient(to left, #0055ff, white);
+    }
+
+    80% {
+        transform: rotate(30deg);
+        background-image: linear-gradient(to bottom, #00bfff, #6a00ff);
+    }
+
+    100% {
+        transform: rotate(0deg);
+        background-image: linear-gradient(to right, #0055ff, #00bfff);
+    }
+}
+
+
+/* FOOTER */
+
+footer{
+    text-align: center;
+    margin: 20px 0px 100px 100px;
+    font-weight: 600;
+}
+
+#upArr{
+    float: right; 
+    margin-right: 20px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background-color: black;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color:#0055ff;
+    border-radius: 10px;
+}
+
